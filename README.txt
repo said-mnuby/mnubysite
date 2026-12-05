@@ -7,3 +7,4 @@ To publish on cPanel, back up the existing site first. Upload and extract the ZI
 Edit the text and contact links in index.html. Replace the portrait and PDF inside assets using the same filenames. The public website and PDF include your contact details. Review both before publishing.
 
 Press Ctrl+K or Command+K to search shortcuts. Use arrow keys and Enter to choose one, or Escape to close. On mobile tap the menu icon. The portrait effect respects reduced motion settings.
+Auto deploiments
